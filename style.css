@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  border: none;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  width: 380px;
+  padding: 40px 30px;
+  text-align: center;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  transition: 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+.container h1 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+.container p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  display: none;
+}
+
+.container input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 15px 0;
+  font-size: 16px;
+  border-radius: 12px;
+  outline: none;
+  border: 2px solid transparent;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: 0.3s;
+}
+
+.container input:focus {
+  border-color: #00c6ff;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.container button {
+  padding: 10px 25px;
+  font-size: 16px;
+  margin: 10px 8px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+#submit {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+}
+
+#submit:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 114, 255, 0.4);
+}
+
+#reset {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  color: white;
+}
+
+#reset:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 75, 43, 0.4);
+}
